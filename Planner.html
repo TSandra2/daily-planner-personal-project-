@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Planner</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📅Daily Planner</h1>
+            <p id="current-date"></p>
+        </header>
+
+        <div class="add-task-section">
+            <input type="text" id="task-input" placeholder="What do you need to do today?" maxlength="200">
+            <input type="time" id="time-input" title="Optional: Set a time">
+            <label class="priority-checkbox">
+                <input type="checkbox" id="priority-input">
+                <span>Must finish today</span>
+            </label>
+            <button id="add-task-btn">Add Task</button>
+        </div>
+
+        <div class="tasks-container">
+            <div class="task-section">
+                <h2>Priority Tasks</h2>
+                <div id="priority-tasks" class="task-list"></div>
+            </div>
+            
+            <div class="task-section">
+                <h2>Regular Tasks</h2>
+                <div id="regular-tasks" class="task-list"></div>
+            </div>
+            
+            <div class="task-section">
+                <h2>Completed Task</h2>
+                <div id="completed-tasks" class="task-list"></div>
+            </div>
+        </div>
+
+        <div class="stats">
+            <span id="task-stats"></span>
+            <button id="clear-completed" style="margin-left: 20px;">Clear Completed</button>
+        </div>
+    </div>
+
+    <script src="planner.js"></script>
+</body>
+</html>
